@@ -195,6 +195,7 @@ export default {
         'AddAssetModule',
         'AssetsNavigatorModule',
         'SubAssetsModule',
+        'AssetPropertiesWidgetModule',
       ],
       [`ai-plugins@${stableTagBasedOnWebSDKVersion}`]: ['assistantAgentProviders'],
     },

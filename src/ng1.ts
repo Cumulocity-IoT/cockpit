@@ -1,5 +1,4 @@
 import '@c8y/ng1-modules/core';
-import '@c8y/ng1-modules/assetPropertyWidget/cumulocity.json';
 import '@c8y/ng1-modules/devicePropertyWidget/cumulocity.json';
 import '@c8y/ng1-modules/assetTable/cumulocity.json';
 import '@c8y/ng1-modules/kpi/cumulocity.json';
